@@ -1,0 +1,1 @@
+GitHubDesktop.NET v0.1.0 · Screenshots show offline sample data. · [Quick start](https://github.com/callummarshall9/github-desktop-net/wiki/Quick-start) · [Screen guide](https://github.com/callummarshall9/github-desktop-net/wiki/Screen-guide)
